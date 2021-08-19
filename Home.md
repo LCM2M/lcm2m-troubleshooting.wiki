@@ -2,4 +2,5 @@ This wiki contains information pertaining to common problems installing and usin
 
 * [Installation](Installation-Troubleshooting)
 * [Configuration](configuration.md)
+* [Network Stability](Network-Stability-Troubleshooting)
 * [Web Application](web_app.md)
