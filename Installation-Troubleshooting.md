@@ -14,3 +14,11 @@ Each item below has a symptom followed by a list of things to check when trouble
 * Is pin 3 on the Caddis 24 volt input connected to ground?
 * Is the device grounded properly?
   * Use a digital multi-meter (DMM) to check between the Caddis signal ground and earth ground. If the reading is anything other than 0.0 VDC, there is a grounding problem.
+
+## Symptom: The Caddis system shows that a machine is down when it is actually running.
+* Is the LED on the device showing solid green, and the device in the web application showing that it is online (not showing the lightning bolt next to the device ID)? Item 3 [here](https://www.lcm2m.com/user-guide-equipment-detail-view/#equipment_detail_view_general_equip_info) shows the location of the device ID in the equipment detail view, and the lightning bolt icon will appear next to this when the device is offline.
+  * If the device is offline no input changes from the machine will be recorded. The network problem that is keeping the device from connecting to the LCM2M servers will have to be corrected.
+* Is pin 2 on the Caddis 24 VDC input connected the +24 VDC signal?
+* Is pin 3 on the Caddis 24 volt input connected to ground?
+* If a digital multi-meter (DMM) is placed with the positive lead on pin 2 and the negative/ground lead on pin 3, is the signal high when the machine is running and low when it is idle/down?
+* Is the device configured to properly read the signal the machine is sending to it? The _Input Config_ item shown as item 2 [here](https://www.lcm2m.com/user-guide-configuration/#edit_device_dialog) is where this is set. If in doubt about this setting, please contact LCM2M support for guidance.
