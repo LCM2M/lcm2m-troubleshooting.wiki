@@ -7,5 +7,5 @@
   * Check your Ethernet network infrastructure.
 
 
-## Symptom: LED on device is green, but flashes constantly or periodically
+## Symptom: LED on device is green, but flashes green constantly or periodically
 * See the previous entry.
