@@ -1,8 +1,4 @@
 ## Symptom: Device is continuously offline in Caddis web app
-* Is it a wifi device?
-  * Open the configuration page for the problem device. Instructions can be found for accessing the device page [here](https://www.lcm2m.com/portfolio-item/getting-a-new-device-online/).
-  * Click on the _Network Status_ tab. Instructions [here](https://www.lcm2m.com/user-guide-configuration/#network_status_tab).
-  * Check the _Signal Strength_ field to make sure that it is 70% or more.
 * Does the device have an IP address? This can be checked on the [Network Status tab](https://www.lcm2m.com/user-guide-configuration/#network_status_tab) under the _IP Address_ value.
   * If the device does not have an IP address, click to switch to the [Network Setup tab](https://www.lcm2m.com/user-guide-configuration/#network_setup_tab) and check whether the device is configured for _DHCP_ or a _STATIC_ ip address.
     * If _DHCP_ is selected, check with your IT service provider to ensure that your network is configured properly for the device to be given an IP address.
