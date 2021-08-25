@@ -22,3 +22,12 @@ Each item below has a symptom followed by a list of things to check when trouble
 * Is pin 3 on the Caddis 24 volt input connected to ground?
 * If a digital multi-meter (DMM) is placed with the positive lead on pin 2 and the negative/ground lead on pin 3, is the signal high when the machine is running and low when it is idle/down?
 * Is the device configured to properly read the signal the machine is sending to it? The _Input Config_ item shown as item 2 [here](https://www.lcm2m.com/user-guide-configuration/#edit_device_dialog) is where this is set. If in doubt about this setting, please contact LCM2M support for guidance.
+
+## Symptom: The LED on the Caddis device periodically turns off, even when it should have power.
+* Is the power supply for the Caddis device losing mains power?
+  * Consult an electrician to resolve the issue.
+* Is the power supply for the Caddis device sized properly?
+  * The Caddis device should have around 2 amps of current available from a power supply.
+  * If multiple Caddis devices are being run off of one power supply, make sure that the total current draw of the Caddis devices does not exceed the current supplying capacity of the power supply.
+* Is the Caddis device grounded properly?
+  * It is possible for the Caddis device to be grounded through its DIN rail mount, but this is not recommended. Please be sure that pin 3 on the Caddis device's power connector is also connected to ground.
