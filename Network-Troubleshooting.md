@@ -34,3 +34,8 @@
   * Is the wifi signal for the device at 70% or above? You will need to refer to the [Network Status tab](https://www.lcm2m.com/user-guide-configuration/#network_status_tab) _Signal Strength_ value to view this metric.
 * Does your network include a firewall?
   * If yes, please review the [preinstall checklist](https://www.lcm2m.com/portfolio-item/pre-install-guide/#network) to make sure that the appropriate addresses are whitelisted and the appropriate ports are open.
+
+## Symptom: The Wifi network the Caddis device was on was removed or had its SSID (name) changed, now the Caddis device will not connect.
+* Use a non-conductive object to press the [bottom recessed button](https://www.lcm2m.com/wp-content/uploads/2019/07/button_on_caddis_device.png) on the Caddis device for 5 seconds and then release.
+  * The LED should turn red within 10 seconds and the access point for the Caddis device should appear on in the list of available wireless networks on your laptop or phone within 2 minutes.
+* Follow the [Getting a New Device Online](https://www.lcm2m.com/portfolio-item/getting-a-new-device-online/) documentation to connect to the new wireless network.
