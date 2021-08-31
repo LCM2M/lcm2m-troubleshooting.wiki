@@ -45,3 +45,10 @@
   * Is the IP address of the Caddis device correct for your network? You can view the [Network Status tab](https://www.lcm2m.com/user-guide-configuration/#network_status_tab) to see what the _IP Address_ is.
     * Confirm with your IT service provider that this is the correct IP address and is not being used.
     * Disconnect the Caddis device from power so that it cannot connect to the network, and then confirm with your IT service provider that any device with the same IP address is off the network.
+
+## Symptom: The Caddis device never shows above a 50-60% Wifi signal strength.
+* Manufacturing environments can be very challenging for wifi based devices. Below is a (non-exhaustive) list of things that can cause problems with wifi signals. If the problem persists and dropping an Ethernet cable to the device is an option, please contact a Caddis sales representative to ask about swapping out your wifi based device for an Ethernet based one.
+  * Moisture absorbs radio signals at the frequencies that wifi operates in. Excessive moisture or wet materials in an environment can decrease wifi signal range.
+  * Concrete between the device and a wireless access point. Concrete holds moisture, which absorbs the radio signal's power in some cases.
+  * Metal between the device and a wireless access point, and excessive metal in the environment (i.e. the building is a metal building with metal walls).
+  * Electrical interference from other radio equipment, or equipment such as EDMs, hydraulic pumps, high voltage contactors, etc.
