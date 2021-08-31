@@ -39,3 +39,9 @@
 * Use a non-conductive object to press the [bottom recessed button](https://www.lcm2m.com/wp-content/uploads/2019/07/button_on_caddis_device.png) on the Caddis device for 5 seconds and then release.
   * The LED should turn red within 10 seconds and the access point for the Caddis device should appear on in the list of available wireless networks on your laptop or phone within 2 minutes.
 * Follow the [Getting a New Device Online](https://www.lcm2m.com/portfolio-item/getting-a-new-device-online/) documentation to connect to the new wireless network.
+
+## Symptom: Once the Caddis device is added to the network, it causes problems with another device or set of devices.
+* The most likely cause of this is an IP address conflict.
+  * Is the IP address of the Caddis device correct for your network? You can view the [Network Status tab](https://www.lcm2m.com/user-guide-configuration/#network_status_tab) to see what the _IP Address_ is.
+    * Confirm with your IT service provider that this is the correct IP address and is not being used.
+    * Disconnect the Caddis device from power so that it cannot connect to the network, and then confirm with your IT service provider that any device with the same IP address is off the network.
